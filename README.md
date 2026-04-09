@@ -12,5 +12,5 @@ This repository contains SQL queries designed to help data analysts and BI profe
 
 10-13 : Data segmentation and report generation.
 
-![Project Interface](assets/Data_Warehouse_Analytics.png)
+![Project Interface](Data_Warehouse_Analytics.png)
 
