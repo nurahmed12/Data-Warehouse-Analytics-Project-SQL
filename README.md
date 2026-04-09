@@ -11,3 +11,6 @@ This repository contains SQL queries designed to help data analysts and BI profe
 07-09 : Advanced time-series analysis, including cumulative sales and YoY growth benchmarks.
 
 10-13 : Data segmentation and report generation.
+
+![Project Interface](assets/Data_Warehouse_Analytics.png)
+
